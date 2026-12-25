@@ -1,2 +1,2 @@
-# plotroom-assets
+# assets
 Public favicon image for Plotroom.
